@@ -1,0 +1,8 @@
+name Spectral subtraction
+icon 16
+description "Subtract a selected sliding Fourier bin."
+
+# Subtract a selected sliding Fourier bin.
+param frequency 375 23625 1500 step 375 unit "Hz"
+param gain 0 1 0.1
+out=spectral(x,frequency,gain)

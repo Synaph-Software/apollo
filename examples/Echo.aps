@@ -1,0 +1,9 @@
+name Echo
+icon 1
+description "Mix in one delayed copy using a circular buffer."
+
+# Mix in one delayed copy using a circular buffer.
+buffer history 12000
+let tap=history[sample]
+history[sample]=x
+out=x+tap*0.4

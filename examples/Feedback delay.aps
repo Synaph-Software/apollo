@@ -1,0 +1,8 @@
+name Feedback delay
+icon 1
+description "Feed some of each repeat back to the delay."
+
+# Feed some of each repeat back to the delay.
+param length 5 1200 280 unit "ms" group "Echo"
+param feedback 0 0.9 0.4 group "Echo"
+out=x+delay(x,length,feedback)*0.5

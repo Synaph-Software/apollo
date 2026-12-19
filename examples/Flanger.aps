@@ -1,0 +1,7 @@
+name Flanger
+icon 13
+description "Sweep a short delay with negative feedback."
+
+# Sweep a short delay with negative feedback.
+let ms=2.7+2*osc(0.23)
+out=mix(x,delay(x,ms,-0.4),0.5)

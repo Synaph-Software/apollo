@@ -1,0 +1,8 @@
+name Resonant filter
+icon 12
+description "Boost a narrow band at the filter cutoff."
+
+# Boost a narrow band at the filter cutoff.
+param cutoff 100 14000 800 log unit "Hz"
+param resonance 0.2 8 2 label "Q"
+out=resonant(x,cutoff,resonance)*0.5

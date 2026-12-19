@@ -1,0 +1,7 @@
+name Hard clip
+icon 4
+description "Flatten everything above the threshold."
+
+# Flatten everything above the threshold.
+param limit 0.01 1 0.45
+out=clamp(x,-limit,limit)

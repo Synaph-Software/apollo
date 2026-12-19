@@ -1,0 +1,8 @@
+name Spectral gate
+icon 17
+description "Measure one bin and lower gain below the threshold."
+
+# Measure one bin and lower gain below the threshold.
+let target=bin(x,750)
+let gain=target>0.01?1:0.25
+out=x*smooth(gain,15)

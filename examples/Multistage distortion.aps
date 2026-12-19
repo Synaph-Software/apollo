@@ -1,0 +1,15 @@
+name Multistage distortion
+icon 3
+description "Apply a local shaping function three times."
+
+# Apply a local shaping function three times.
+module color
+fn warm(a,d)=return tanh(a*d)
+endmodule
+stage Input
+let signal=highpass(x,80)
+repeat 3 as i
+    signal=color.warm(signal,1.6-i*0.2)
+end
+stage Output
+out=lowpass(signal,6500)*0.65

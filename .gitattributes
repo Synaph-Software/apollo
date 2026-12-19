@@ -1,0 +1,3 @@
+* text=auto eol=lf
+updates/** -text
+*.png binary

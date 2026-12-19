@@ -1,0 +1,9 @@
+name Simple compressor
+icon 23
+description "Reduce peaks above the chosen threshold."
+
+# Reduce peaks above the chosen threshold.
+param threshold -40 0 -12 unit "dB"
+let top=db(threshold)
+let volume=envelope(x,2,140)
+out=x*min(1,top/max(volume,0.0001))

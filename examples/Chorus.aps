@@ -1,0 +1,7 @@
+name Chorus
+icon 5
+description "Modulate a delay for a second moving voice."
+
+# Modulate a delay for a second moving voice.
+let ms=19+4*osc(0.8)
+out=mix(x,delay(x,ms,0),0.42)

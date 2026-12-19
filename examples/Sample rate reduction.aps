@@ -1,0 +1,7 @@
+name Sample rate reduction
+icon 8
+description "Repeat one sample for a block of frames."
+
+# Repeat one sample for a block of frames.
+param length 1 48 5 int unit "samples"
+out=hold(x,length)

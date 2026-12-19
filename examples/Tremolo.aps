@@ -1,0 +1,8 @@
+name Tremolo
+icon 6
+description "Change volume with a slow oscillator."
+
+# Change volume with a slow oscillator.
+param speed 0.1 20 4 unit "Hz"
+param depth 0 1 0.65
+out=x*mix(1, 0.5 + 0.5*osc(speed), depth)

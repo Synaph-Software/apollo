@@ -1,0 +1,8 @@
+name Fold
+icon 3
+description "Use the sine curve to fold larger peaks."
+
+# Use the sine curve to fold larger peaks.
+param folds 1 12 4
+param level 0 1 0.4
+out=sin(x*folds)*level

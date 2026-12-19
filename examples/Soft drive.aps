@@ -1,0 +1,8 @@
+name Soft drive
+icon 3
+description "Round off the peaks and trim the level."
+
+# Round off the peaks and trim the level.
+param drive 1 8 2
+param level 0 1 0.65
+out = tanh(x * drive) * level

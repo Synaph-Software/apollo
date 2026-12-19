@@ -1,0 +1,9 @@
+name Envelope follower
+icon 23
+description "Track peaks to open a soft noise gate."
+
+# Track peaks to open a soft noise gate.
+param attack 1 60 5 unit "ms"
+param release 1 500 80 unit "ms"
+let level = envelope(x,attack,release)
+out=x*clamp(level*20,0,1)

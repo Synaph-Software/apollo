@@ -1,0 +1,17 @@
+name Control gallery
+icon 26
+description "Arrange named controls with groups and units."
+
+# Arrange named controls with groups and units.
+param level -30 9 0 unit "dB" step 0.5 group "Input"
+param reverse 0 1 0 toggle group "Input" label "Invert polarity"
+param type 0 2 0 enum "Clean|Warm|Hard" group "Drive"
+param drive 1 9 2 group "Drive" help "Boost before clipping"
+param cutoff 100 20000 9500 log unit "Hz" group "Tone"
+param floorHz 20 800 80 log unit "Hz" group "Tone" label "Low cut"
+param holdTime 1 16 1 int group "Texture" advanced
+param hiss 0 0.2 0 step 0.001 group "Texture" advanced
+param trim 0 1 0.8 order 2 group "Input"
+let dry=x*db(level)*(reverse?-1:1)
+let shaped=type==0?dry:(type==1?tanh(dry*drive):clip(dry*drive))
+out=hold(highpass(lowpass(shaped,cutoff),floorHz),holdTime)*trim+noise()*hiss

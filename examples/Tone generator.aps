@@ -1,0 +1,7 @@
+name Tone generator
+icon 7
+description "Produce a quiet sine wave in hertz."
+
+# Produce a quiet sine wave in hertz.
+param pitch 20 5000 440 unit "Hz" log step 1
+out=osc(pitch)*0.08

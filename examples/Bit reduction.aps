@@ -1,0 +1,8 @@
+name Bit reduction
+icon 4
+description "Round the signal to discrete amplitude steps."
+
+# Round the signal to discrete amplitude steps.
+param bits 2 16 6 int
+let levels=pow(2,bits-1)
+out=round(x*levels)/levels

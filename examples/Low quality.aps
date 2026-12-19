@@ -1,0 +1,10 @@
+name Low quality
+icon 8
+description "Limit bandwidth, sample rate and bit depth."
+
+# Limit bandwidth, sample rate and bit depth.
+param enabled 0 1 1 toggle
+param quality 0 2 1 enum "Radio|Tape|Phone"
+let stepSize=quality==0?32:64
+let y=hold(lowpass(x,3400),quality+3)
+out=enabled?round(y*stepSize)/stepSize:x

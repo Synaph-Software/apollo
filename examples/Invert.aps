@@ -1,0 +1,6 @@
+name Invert
+icon 7
+description "Reverse the polarity of each sample."
+
+# Reverse the polarity of each sample.
+out=-x

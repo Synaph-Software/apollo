@@ -1,0 +1,7 @@
+name High pass
+icon 12
+description "Remove frequencies below a cutoff."
+
+# Remove frequencies below a cutoff.
+param cutoff 20 8000 150 log unit "Hz"
+out=highpass(x,cutoff)

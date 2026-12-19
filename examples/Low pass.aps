@@ -1,0 +1,7 @@
+name Low pass
+icon 12
+description "Use a one-pole filter to reduce treble."
+
+# Use a one-pole filter to reduce treble.
+param cutoff 30 20000 1500 log unit "Hz"
+out=lowpass(x,cutoff)

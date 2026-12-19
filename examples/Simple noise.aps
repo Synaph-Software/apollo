@@ -1,0 +1,7 @@
+name Simple noise
+icon 20
+description "Mix in a quiet, repeatable random signal."
+
+# Mix in a quiet, repeatable random signal.
+param level 0 0.1 0.02 step 0.001
+out=x+level*noise()

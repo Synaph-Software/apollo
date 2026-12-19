@@ -1,0 +1,6 @@
+name Pass through
+icon 0
+description "Compare unchanged input and output."
+
+# Compare unchanged input and output.
+out=x

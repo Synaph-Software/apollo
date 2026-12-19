@@ -1,0 +1,8 @@
+name Smooth
+icon 12
+description "Blend each sample into the stored previous state."
+
+# Blend each sample into the stored previous state.
+param amount 0.01 1 0.18
+state = z + amount * (x - z)
+out = z

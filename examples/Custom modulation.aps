@@ -1,0 +1,11 @@
+name Custom modulation
+icon 15
+description "Use persistent phase to move between two tones."
+
+# Use persistent phase to move between two tones.
+memory phase=0
+phase=phase+(2+osc(0.4))/sampleRate
+if phase>=1
+    phase=phase-1
+end
+out=x*0.7+x*0.3*sin(phase*2*pi)

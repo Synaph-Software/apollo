@@ -1,0 +1,7 @@
+name Ring modulation
+icon 7
+description "Multiply the input by a bipolar tone."
+
+# Multiply the input by a bipolar tone.
+param carrier 1 1200 60 unit "Hz" log
+out = x * osc(carrier)

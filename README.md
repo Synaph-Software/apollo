@@ -24,3 +24,7 @@ Windows application for real-time microphone processing, audio monitoring, recor
 Use [Issues](https://github.com/Synaph-Software/apollo/issues) for reproducible bugs and feature requests. Remove personal paths, device identifiers and private recordings from attachments. Follow the [security policy](SECURITY.md) for sensitive reports.
 
 [Privacy](PRIVACY.md) · [Software terms](NOTICE.md) · [Third-party notices](licenses) · [Update format](docs/Updates.md)
+
+## Development and funding
+
+Apollo was developed with the assistance of AI tools. For this reason, Synaph has chosen to distribute Apollo free of charge, without monetization or the acceptance of donations.
